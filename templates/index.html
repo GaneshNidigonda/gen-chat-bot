@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GenAI RAG Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🧠 GenAI RAG Assistant</h1>
+            <div class="header-controls">
+                <button id="new-chat-btn" class="new-chat-btn">New Chat</button>
+                <div id="status">Ready</div>
+            </div>
+        </header>
+
+        <div id="chat-container">
+            <div id="chat-messages">
+                <div class="message assistant-message">
+                    <strong>Assistant:</strong> Hello! I'm a RAG-powered assistant. I can help you with questions about account management, security settings, and more. What would you like to know?
+                </div>
+            </div>
+            <div id="input-container">
+                <input type="text" id="user-input" placeholder="Ask about account management, security, etc..." maxlength="500">
+                <button id="send-button">Send</button>
+            </div>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
